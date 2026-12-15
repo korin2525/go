@@ -8,5 +8,9 @@ window.LINKS={
 "L0017_376":"https://a.r10.to/hRnGjg","L0018_820":"https://a.r10.to/hPsdP9","L0019_465":"https://a.r10.to/hgMP1T",
 "L0020_198":"https://a.r10.to/h5imiJ","L0021_421":"https://a.r10.to/hY10rf","L0022_537":"https://a.r10.to/hP1i30",
 "L0023_689":"https://a.r10.to/hgkcjg","L0024_274":"https://a.r10.to/h8Uf9f","L0025_815":"https://a.r10.to/h8Ufct",
-"L0026_396":"https://a.r10.to/hPlCzk","L0027_508":"https://a.r10.to/h5qcQT"
+"L0026_396":"https://a.r10.to/hPlCzk","L0027_508":"https://a.r10.to/h5qcQT",
+"L0028_301":"https://a.r10.to/hPZx9x","L0029_302":"https://a.r10.to/hg5ria","L0030_303":"https://a.r10.to/hY6nPc",
+"L0031_304":"https://a.r10.to/h5tG19","L0032_305":"https://a.r10.to/hPXxGp","L0033_306":"https://a.r10.to/hPW88X",
+"L0034_307":"https://a.r10.to/hgHZka","L0035_308":"https://a.r10.to/hgcE6p","L0036_309":"https://a.r10.to/hPKoc9",
+"L0037_310":"https://a.r10.to/hFwUJB","L0038_311":"https://a.r10.to/hPJwJs"
 };
