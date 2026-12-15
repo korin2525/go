@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>楽天のページへ移動しています</title>
+<style>body{font-family:sans-serif;text-align:center;padding:40px 16px;color:#333}a{display:inline-block;margin-top:16px;padding:12px 24px;background:#bf0000;color:#fff;border-radius:8px;text-decoration:none}</style>
+</head><body>
+<p>楽天のページへ移動しています…</p>
+<p><a id="go" href="https://www.rakuten.co.jp/">開かないときはこちら</a></p>
+<script src="links.js"></script>
+<script>
+(function(){
+  var GAS="https://script.google.com/macros/s/AKfycbwDT8d1bFkSAZ5eUh9pPJciuXblrWezkQvIZ8L-Cl-r79VWOb1KnziLIZ4mVGQC8k5T/exec";
+  var id=(new URLSearchParams(location.search).get("id")||location.search.slice(1)).trim();
+  var dest=(window.LINKS||{})[id];
+  if(!dest){document.querySelector("p").textContent="リンクが見つかりませんでした";return;}
+  document.getElementById("go").href=dest;
+  try{fetch(GAS+"?id="+encodeURIComponent(id),{mode:"no-cors",keepalive:true});}catch(e){}
+  setTimeout(function(){location.replace(dest);},250);
+})();
+</script>
+</body></html>
